@@ -1,0 +1,4 @@
+PyQt5==5.15.11
+deep-translator==1.11.4
+winsdk==1.0.0b10
+pyinstaller==6.8.0
