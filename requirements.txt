@@ -1,0 +1,5 @@
+PyQt5==5.15.11
+Pillow==10.4.0
+pytesseract==0.3.13
+deep-translator==1.11.4
+pyinstaller==6.8.0
